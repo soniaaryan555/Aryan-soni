@@ -1,0 +1,6 @@
+{
+  "name": "Sero Bar & Restaurant",
+  "description": "Premium, agency-quality mobile experience for Sero Bar & Restaurant, Indore's destination for fine food and handcrafted spirits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

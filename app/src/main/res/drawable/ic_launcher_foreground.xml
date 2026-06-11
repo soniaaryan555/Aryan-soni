@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shield Profile - Elegant Matte Gold -->
+    <path
+        android:pathData="M54,22 L32,32 L32,56 C32,74 46,84 54,88 C62,84 76,74 76,56 L76,32 Z"
+        android:strokeColor="#C9A14A"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+
+    <!-- Inner Shield Profile - Soft Metallic Gold Glow -->
+    <path
+        android:pathData="M54,28 L38,35 L38,54 C38,68 49,76 54,80 C59,76 70,68 70,54 L70,35 Z"
+        android:strokeColor="#E5C583"
+        android:strokeWidth="1.2"
+        android:fillColor="#0A0A0A" />
+
+    <!-- Crown motif / Crest top (above shield) -->
+    <path
+        android:pathData="M45,15 L47,19 L54,17 L61,19 L63,15 L59,13 L54,15 L49,13 Z"
+        android:fillColor="#E5C583"/>
+
+    <!-- Stylized Geometric Lion head elements inside the shield -->
+    <!-- Mane / Outlines -->
+    <path
+        android:pathData="M44,42 L54,34 L64,42 L60,48 L54,44 L48,48 Z"
+        android:fillColor="#C9A14A" />
+    
+    <!-- Nose & Snout -->
+    <path
+        android:pathData="M54,46 L50,56 L58,56 Z"
+        android:fillColor="#E5C583" />
+    <path
+        android:pathData="M52,56 L50,64 L54,62 L58,64 L56,56 Z"
+        android:fillColor="#C9A14A" />
+
+    <!-- Left & Right Eyes -->
+    <path
+        android:pathData="M47,48 L51,51"
+        android:strokeColor="#F5F0E8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M61,48 L57,51"
+        android:strokeColor="#F5F0E8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Chin/Beard Detail -->
+    <path
+        android:pathData="M50,66 L54,74 L58,66 Z"
+        android:fillColor="#E5C583" />
+</vector>
